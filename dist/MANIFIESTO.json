@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "99123dd16639190e1a820d0554524fc027dc5478247df6df4779eac2ef1a63fa",
+  "titulo": "DocScanner: PDF Scanner and OCR – AI Document Scanner and PDF Editor",
+  "slug": "docscanner-pdf-scanner-and-ocr-ai-docume",
+  "repo": "https://github.com/lexfinnexus/docscanner-pdf-scanner-and-ocr-ai-docume",
+  "fecha": "2026-12-01T10:33:13.701293+00:00",
+  "archivos": {
+    "README.md": "f7361d101b3859ef384ceaab73093b93e2385392764e0ab538649901657bf023",
+    "INFORME_PRELIMINAR.md": "4f65380513305bf6d2bd2c4c191ea8941d6a7cc7796e68cc31da9615f29969f0",
+    "INFORME_LEGAL.md": "021051b7d786b4fae001d9d9a245ec7c2666d2a15e0f8260358eacd1ef1ff28d",
+    "legal/DECLARACION_DE_ACCESIBILIDAD.md": "cd1b02ef7e4054de870ec36c1de9ad2f544617c8e3c71feb2faaa52772cb9dcb",
+    "legal/GOVERNANCE.md": "9852656cd4b6e28cb3e84a5d32f09f9899b87cc2c5a1389f55a6cd18287ee41f",
+    "legal/POLITICA_DE_PRIVACIDAD.md": "7c5efb2acd2467b7f9ab98bf16e22d15e4c9f3467a59dfaedcd825fd09b5cbb5",
+    "legal/POLITICA_DE_SEGURIDAD.md": "b35da7e9e46464879130f6349c93acb4a271117d40f641416249d7057b91f622",
+    "LICENSE": "9da16d3eb1cba16e0ff94116c7352d0612aa8898960e59a733134c1a9d40449c"
+  }
+}
